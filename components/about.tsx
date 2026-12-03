@@ -7,7 +7,7 @@ import {useInView} from "react-intersection-observer";
 import {useActiveSectionContext} from "@/context/active-section-context";
 
 export default function About() {
-    const{ref, inView} = useInView();
+    const{ref, inView} = useInView({threshold: 0.5});
     const { setActive, timeOfLastClick } = useActiveSectionContext();
 
     useEffect(() => {
@@ -29,7 +29,7 @@ export default function About() {
             <SectionHeading>About Me</SectionHeading>
             
             <p className="mb-4">
-                I&#39;m a CS student at RPI with a focus on backend development and AI/ML. I enjoy building scalable APIs, messing around with ML models, and connecting classroom theory to real world examples.
+                I&#39;m a CS student at RPI with a focus on backend development. I enjoy building scalable APIs and connecting classroom theory to real world examples.
             </p>
 
             <p className="mb-4">
