@@ -19,7 +19,7 @@ export default function Projects() {
     }, [inView, setActive, timeOfLastClick]);
 
     return (
-        <motion.section className="sm:mb-40 text-center" ref= {ref} id="projects"
+        <motion.section className="sm:mb-40 text-center scroll-mt-28" ref= {ref} id="projects"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}>
@@ -38,7 +38,7 @@ export default function Projects() {
 }
 type ProjectProps = (typeof projectsData)[0];
 
-function Project({title, description, tags, imageUrl, projectUrl}: ProjectProps) {
+function Project({title, date, description, tags, imageUrl, projectUrl}: ProjectProps) {
     return(
         <section className="group bg-gray-100 max-w-[42rem] rounded-lg border
     border-black/5 overflow-hidden relative sm:pr-8 sm:h-[25rem]
@@ -47,6 +47,7 @@ function Project({title, description, tags, imageUrl, projectUrl}: ProjectProps)
                 <div className="pt-4 pb-7 px-5 sm:pl-10 sm:pr-2 sm:pt-10
           sm:max-w-[50%] flex flex-col h-full">
                     <h3 className="text-2xl font-semibold">{title}</h3>
+                    <p className="text-sm text-gray-500">{date}</p>
                     <p className="mt-2 leading-relaxed text-gray-700 mb-2">{description}</p>
                     <ul className="flex flex-wrap mt-2 gap-2 sm:mt-auto mb-2">
                         {tags.map((tag, index) => (

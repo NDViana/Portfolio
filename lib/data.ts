@@ -1,8 +1,7 @@
-import { Briefcase} from "lucide-react";
+import { Briefcase, GraduationCap, Users } from "lucide-react";
 import PSoftToolsFrontEnd from "@/public/PSoftToolsFrontend.png";
-import racetrack_padded_gif from "@/public/racetrack_padded_final.gif";
-import racetrack_padded_static from "@/public/racetrack_padded_static.png";
 import BarbellBenders from "@/public/BarbellBenders.png";
+
 export const links = [
     {
         name: "Home",
@@ -32,51 +31,60 @@ export const links = [
 
 export const experience = [
     {
-        year: "2026",
-        title: "Factory Systems Setup (FSS) Intern",
+        year: "Expected May 2027",
+        title: "B.S. in Computer Science",
+        location: "Rensselaer Polytechnic Institute",
+        description: "GPA: 3.36/4.0. Coursework: Data Structures, Algorithms, Computer Architecture & OS, Database Systems, Software Design & Documentation.",
+        icon: GraduationCap
+    },
+    {
+        year: "Mar 2026 – Aug 2026",
+        title: "Factory Systems Setup Intern",
         location: "GlobalFoundries",
-        description: "Develop internal Python automation tools to accelerate factory systems verification, streamline cross-functional workflows, and reduce process cycle times.",
+        description: "Engineered custom backend logic in a monolithic Django application to enforce business rules for factory verification. Designed complex Oracle SQL queries, translated technical requirements, and mentored team members.",
         icon: Briefcase
     },
+    {
+        year: "Sep 2023 – May 2025",
+        title: "Vice President",
+        location: "Coding&&Community",
+        description: "Coordinated regional community events and hackathons introducing foundational computer science concepts to K-12 students. Managed student instructors and developed Python curricula to teach core programming and problem-solving fundamentals.",
+        icon: Users
+    }
 ]
 
 export const projectsData = [
     {
+        title: "Vessel",
+        date: "Feb 2026 – Present",
+        description: "Architected a 4-layer RESTful API in Java and Spring Boot for an iOS client. Enforced strict separation of concerns, modeled relational PostgreSQL schemas, engineered unit tests using JUnit 5, and containerized the API using Docker Compose.",
+        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Docker", "JUnit 5", "Mockito"],
+        imageUrl: BarbellBenders,
+        projectUrl: "https://github.com/NDViana/VesselBackend"
+    },
+    {
         title: "PSoft Tools",
-        description:
-            "An open-source educational platform designed to help students grasp Principles of Software concepts. " +
-            "It features automated problem generation, solution verification, and visualizations of common design patterns.",
-
-        tags: ["React", "TypeScript", "Python", "Git"],
+        date: "Jan 2025 – May 2025",
+        description: "Implemented Python validation logic for Hoare Triple counterexamples and built functionality to generate sample Hoare Triples for students to practice formal specification. Integrated backend features with a TypeScript frontend in an agile student team through Git workflows and peer code reviews.",
+        tags: ["Python", "Git", "TypeScript"],
         imageUrl: PSoftToolsFrontEnd,
         projectUrl: "https://github.com/tolmiery/PSoft-Tools"
-
-    },
-    {
-        title: "RL Racetrack",
-        description:
-            "This project implements a Q-learning agent that learns to drive a car around a racetrack. The agent learns to navigate from a starting line to a finish line while avoiding going off-track. The environment is built using a custom Gymnasium-compatible interface with Pygame visualization.",
-        tags: ["Python", "Q-learning", "Reinforcement Learning"],
-        imageUrl: racetrack_padded_static,
-        imageUrlHover: racetrack_padded_gif,
-        projectUrl: "https://github.com/NDViana/RLRacetrack" // Update with your actual repo URL
-    },
-    {
-        title: "Barbell Benders",
-        description: "A full workout tracker backend with JWT authentication, PostgreSQL integration, and RESTful APIs for managing user accounts and workouts. Deployed with Docker and documented via Swagger UI.",
-        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Swagger", "Maven"],
-        imageUrl: BarbellBenders,
-        projectUrl: "https://github.com/NDViana/Barbell-Benders-Backend"
     }
-
-
 ]
 
 export const skillsData = [
     "Java",
     "Python",
-    "Git",
-    "PostgreSQL",
+    "SQL (Oracle, PostgreSQL)",
     "Spring Boot",
-    "Reinforcement Learning",
+    "Spring Data JPA",
+    "Django",
+    "JUnit 5",
+    "Mockito",
+    "REST",
+    "Docker",
+    "Git",
+    "Linux",
+    "English",
+    "Spanish"
 ] as const;

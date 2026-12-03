@@ -37,8 +37,7 @@ export default  function Intro()
                 Hi my name is
                 <span className="font-bold">  Nathaniel.</span> I&apos;m a{" "}
                 <span className="font-bold">CS student at RPI</span>. I specialize in{" "}
-                <span className="font-bold">Backend Development</span> and{" "}
-                <span className="font-bold">AI/ML</span>. I&apos;m passionate about building projects and gaining experience in the tech industry.
+                <span className="font-bold">Backend Development</span>. I&apos;m passionate about building projects and gaining experience in the tech industry.
                 <br/>
 
             </motion.h1>
